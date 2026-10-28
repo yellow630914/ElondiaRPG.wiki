@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/plan/BUGS.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.3.5/docs/plan/BUGS.md) 自動產生（v0.3.5）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/plan/BUGS.md`](https://github.com/yellow630914/ElondiaRPG/blob/claude%2Fadmiring-tesla-zzw8ii/docs/plan/BUGS.md) 自動產生（v0.3.5）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 上層：[計畫與追蹤](%E8%A8%88%E7%95%AB%E8%88%87%E8%BF%BD%E8%B9%A4)。
 > 這裡記**程式沒有照規則或文件運作**的問題：會出錯、當掉、算錯、資料讀錯、畫面顯示和實際結果不一致。規則本身不合理（程式照設計在跑，但設計有問題）記到 [業務邏輯問題](%E6%A5%AD%E5%8B%99%E9%82%8F%E8%BC%AF%E5%95%8F%E9%A1%8C)。
@@ -10,6 +10,4 @@
 
 ## 2. 待確認是不是 Bug
 
-| # | 問題 | 說明 | 位置 |
-|---|---|---|---|
-| B1（原 Q2） | **世界書「价格参考-货币体系」永遠不會注入** | 它在世界書裡是常駐、沒有關鍵字，卻沒有列進常駐名單，落到關鍵字模式就永遠不觸發。可能是刻意的（貨幣說明由規則的 `{{currency}}` 提供） | `src/narrator/lore.ts` |
+目前沒有。
