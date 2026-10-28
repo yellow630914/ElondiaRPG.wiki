@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/claude%2Fadmiring-tesla-zzw8ii/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.3.5/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.3.4。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.3.5。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -87,10 +87,22 @@
 | [文件地圖](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96) | 所有設計文件的階層、依賴關係與維護規則 |
 | [內建內容的產生腳本](%E5%85%A7%E5%BB%BA%E5%85%A7%E5%AE%B9%E7%9A%84%E7%94%A2%E7%94%9F%E8%85%B3%E6%9C%AC) | 艾隆迪亞內建內容的產生腳本與執行順序 |
 | [世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB) | worldgen 的工作計畫 |
-| [UI 改版計畫](UI-%E6%94%B9%E7%89%88%E8%A8%88%E7%95%AB) | UI v2 的分階段計畫 |
 | [像素素材管線](%E5%83%8F%E7%B4%A0%E7%B4%A0%E6%9D%90%E7%AE%A1%E7%B7%9A) | 像素圖示與地圖格的素材管線 |
 | [模組化像素立繪規格](%E6%A8%A1%E7%B5%84%E5%8C%96%E5%83%8F%E7%B4%A0%E7%AB%8B%E7%B9%AA%E8%A6%8F%E6%A0%BC) | 用 ComfyUI 產生立繪素材的規格 |
-| [待決定事項](%E5%BE%85%E6%B1%BA%E5%AE%9A%E4%BA%8B%E9%A0%85) | — |
-| [程式中發現的問題](%E7%A8%8B%E5%BC%8F%E4%B8%AD%E7%99%BC%E7%8F%BE%E7%9A%84%E5%95%8F%E9%A1%8C) | — |
+
+## 計畫與追蹤
+
+| 頁面 | 內容 |
+|---|---|
+| [計畫與追蹤](%E8%A8%88%E7%95%AB%E8%88%87%E8%BF%BD%E8%B9%A4) | 分類、流程、完成紀錄 |
+| [Bug](Bug) | 程式沒有照規則運作的問題 |
+| [業務邏輯問題](%E6%A5%AD%E5%8B%99%E9%82%8F%E8%BC%AF%E5%95%8F%E9%A1%8C) | 程式照設計運作，但規則不合理的地方 |
+| [未來計畫](%E6%9C%AA%E4%BE%86%E8%A8%88%E7%95%AB) | 已經決定要做的事 |
+| [點子庫](%E9%BB%9E%E5%AD%90%E5%BA%AB) | 還沒決定要不要做的構想：來源與全部點子一覽 |
+| [點子：早期設計](%E9%BB%9E%E5%AD%90%EF%BC%9A%E6%97%A9%E6%9C%9F%E8%A8%AD%E8%A8%88) | 點子的來源：早期設計文件裡還沒做的構想 |
+| [點子：2026 年 10 月盤點](%E9%BB%9E%E5%AD%90%EF%BC%9A2026-%E5%B9%B4-10-%E6%9C%88%E7%9B%A4%E9%BB%9E) | 點子的來源：盤點時列出、先不做的項目 |
+| [點子：玩家回饋](%E9%BB%9E%E5%AD%90%EF%BC%9A%E7%8E%A9%E5%AE%B6%E5%9B%9E%E9%A5%8B) | 點子的來源：玩家回饋引出的構想 |
+| [點子：開發討論](%E9%BB%9E%E5%AD%90%EF%BC%9A%E9%96%8B%E7%99%BC%E8%A8%8E%E8%AB%96) | 點子的來源：開發討論中提出的構想 |
+| [UI 改版計畫](UI-%E6%94%B9%E7%89%88%E8%A8%88%E7%95%AB) | UI v2 的分階段計畫 |
 
 > 這個 wiki 由 repo 裡的文件自動產生（`tools/wiki/build.mjs`），推送版本 tag 時同步。文件以程式為準，見[文件地圖](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96)。
