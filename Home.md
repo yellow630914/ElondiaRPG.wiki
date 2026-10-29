@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.3.6/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.3.7/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.3.6。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.3.7。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -124,5 +124,6 @@
 | [點子：玩家回饋](%E9%BB%9E%E5%AD%90%EF%BC%9A%E7%8E%A9%E5%AE%B6%E5%9B%9E%E9%A5%8B) | 點子的來源：玩家回饋引出的構想 |
 | [點子：開發討論](%E9%BB%9E%E5%AD%90%EF%BC%9A%E9%96%8B%E7%99%BC%E8%A8%8E%E8%AB%96) | 點子的來源：開發討論中提出的構想 |
 | [UI 改版計畫](UI-%E6%94%B9%E7%89%88%E8%A8%88%E7%95%AB) | UI v2 的分階段計畫 |
+| [手機版 UI 計畫](%E6%89%8B%E6%A9%9F%E7%89%88-UI-%E8%A8%88%E7%95%AB) | 手機直式版面的規劃與決定 |
 
 > 這個 wiki 由 repo 裡的文件自動產生（`tools/wiki/build.mjs`），每次發布新版本時同步。文件以程式為準，見[文件地圖](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96)。
