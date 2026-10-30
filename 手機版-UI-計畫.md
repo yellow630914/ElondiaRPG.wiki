@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/plan/MOBILE_UI_PLAN.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.3.7/docs/plan/MOBILE_UI_PLAN.md) 自動產生（v0.3.7）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/plan/MOBILE_UI_PLAN.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.0/docs/plan/MOBILE_UI_PLAN.md) 自動產生（v0.4.0）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 上層：[計畫與追蹤](%E8%A8%88%E7%95%AB%E8%88%87%E8%BF%BD%E8%B9%A4)。狀態：**規劃中**，探索畫面的方向已定，還沒動遊戲程式。
 

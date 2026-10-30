@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.3.7/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.0/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.3.7。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.4.0。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -60,6 +60,8 @@
 | [特殊任務與劇情旗標](%E7%89%B9%E6%AE%8A%E4%BB%BB%E5%8B%99%E8%88%87%E5%8A%87%E6%83%85%E6%97%97%E6%A8%99) | 劇情與事件：特殊任務的結構、條件、旗標 |
 | [事件視窗](%E4%BA%8B%E4%BB%B6%E8%A6%96%E7%AA%97) | 劇情與事件：要玩家回應的事件 |
 | [地下城的色情事件](%E5%9C%B0%E4%B8%8B%E5%9F%8E%E7%9A%84%E8%89%B2%E6%83%85%E4%BA%8B%E4%BB%B6) | 劇情與事件：成人向：地下城色情事件與寄生物 |
+| [慾望指標](%E6%85%BE%E6%9C%9B%E6%8C%87%E6%A8%99) | 人物與關係：成人向：慾望指標、慾望流派、雙面效應與鎖 |
+| [魅魔的遊樂園](%E9%AD%85%E9%AD%94%E7%9A%84%E9%81%8A%E6%A8%82%E5%9C%92) | 劇情與事件：成人向：主題地下城「緋夢樂園」 |
 | [提示詞結構](%E6%8F%90%E7%A4%BA%E8%A9%9E%E7%B5%90%E6%A7%8B) | AI 與呈現：AI 服務、AI 開關、提示詞結構、快取、世界書注入 |
 | [角色形象插圖](%E8%A7%92%E8%89%B2%E5%BD%A2%E8%B1%A1%E6%8F%92%E5%9C%96) | AI 與呈現：形象圖的生成（OpenAI、NovelAI、ComfyUI）與上傳 |
 | [介面語言](%E4%BB%8B%E9%9D%A2%E8%AA%9E%E8%A8%80) | AI 與呈現：繁體／簡體中文的介面與提示詞 |
@@ -108,6 +110,7 @@
 | [內建內容的產生腳本](%E5%85%A7%E5%BB%BA%E5%85%A7%E5%AE%B9%E7%9A%84%E7%94%A2%E7%94%9F%E8%85%B3%E6%9C%AC) | 艾隆迪亞內建內容的產生腳本與執行順序 |
 | [世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB) | worldgen 的工作計畫 |
 | [像素素材管線](%E5%83%8F%E7%B4%A0%E7%B4%A0%E6%9D%90%E7%AE%A1%E7%B7%9A) | 像素圖示與地圖格的素材管線 |
+| [背景圖的生圖腳本](%E8%83%8C%E6%99%AF%E5%9C%96%E7%9A%84%E7%94%9F%E5%9C%96%E8%85%B3%E6%9C%AC) | 背景圖的提示詞與 ComfyUI、NovelAI、ChatGPT 生圖腳本 |
 | [模組化像素立繪規格](%E6%A8%A1%E7%B5%84%E5%8C%96%E5%83%8F%E7%B4%A0%E7%AB%8B%E7%B9%AA%E8%A6%8F%E6%A0%BC) | 用 ComfyUI 產生立繪素材的規格 |
 
 ## 計畫與追蹤
