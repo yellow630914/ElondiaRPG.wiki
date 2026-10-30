@@ -1,6 +1,6 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.0/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/claude%2Fadmiring-tesla-zzw8ii/assets/map/elondia-map.webp)
 
 目前的 wiki 對應 v0.4.0。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
@@ -128,5 +128,7 @@
 | [點子：開發討論](%E9%BB%9E%E5%AD%90%EF%BC%9A%E9%96%8B%E7%99%BC%E8%A8%8E%E8%AB%96) | 點子的來源：開發討論中提出的構想 |
 | [UI 改版計畫](UI-%E6%94%B9%E7%89%88%E8%A8%88%E7%95%AB) | UI v2 的分階段計畫 |
 | [手機版 UI 計畫](%E6%89%8B%E6%A9%9F%E7%89%88-UI-%E8%A8%88%E7%95%AB) | 手機直式版面的規劃與決定 |
+| [角色線計畫](%E8%A7%92%E8%89%B2%E7%B7%9A%E8%A8%88%E7%95%AB) | 白百合巡禮與琥珀的角色線（R9） |
+| [開發回顧：問題盤點](%E9%96%8B%E7%99%BC%E5%9B%9E%E9%A1%A7%EF%BC%9A%E5%95%8F%E9%A1%8C%E7%9B%A4%E9%BB%9E) | 開發以來遇到的問題、原因與防範 |
 
 > 這個 wiki 由 repo 裡的文件自動產生（`tools/wiki/build.mjs`），每次發布新版本時同步。文件以程式為準，見[文件地圖](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96)。

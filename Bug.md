@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/plan/BUGS.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.0/docs/plan/BUGS.md) 自動產生（v0.4.0）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/plan/BUGS.md`](https://github.com/yellow630914/ElondiaRPG/blob/claude%2Fadmiring-tesla-zzw8ii/docs/plan/BUGS.md) 自動產生（v0.4.0）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 上層：[計畫與追蹤](%E8%A8%88%E7%95%AB%E8%88%87%E8%BF%BD%E8%B9%A4)。
 > 這裡記**程式沒有照規則或文件運作**的問題：會出錯、當掉、算錯、資料讀錯、畫面顯示和實際結果不一致。規則本身不合理（程式照設計在跑，但設計有問題）記到 [業務邏輯問題](%E6%A5%AD%E5%8B%99%E9%82%8F%E8%BC%AF%E5%95%8F%E9%A1%8C)。
@@ -10,4 +10,6 @@
 
 ## 2. 待確認是不是 Bug
 
-目前沒有。
+| # | 問題 | 現況 | 相關 |
+|---|---|---|---|
+| B14 | **形象圖同一毫秒的兩版會互相蓋掉** | 各版的 key 是 `種子:角色id~時間（毫秒）`（`stores/portraits.ts` 的 `versionKey`）。2026-10-29 跑全部測試時，`imageStudio.spec` 的「微調」測試偶發失敗一次（生成與微調在同一毫秒，只剩一版），之後連跑多次沒有重現。實際遊玩時兩次生成不會在同一毫秒，但匯入、測試這類連續寫入可能碰到 | [角色形象插圖](%E8%A7%92%E8%89%B2%E5%BD%A2%E8%B1%A1%E6%8F%92%E5%9C%96) 第 4 節 |
