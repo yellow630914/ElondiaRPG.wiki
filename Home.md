@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.3/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.4/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.4.3。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.4.4。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -129,6 +129,8 @@
 | [手機版畫面：剩下的事](%E6%89%8B%E6%A9%9F%E7%89%88%E7%95%AB%E9%9D%A2%EF%BC%9A%E5%89%A9%E4%B8%8B%E7%9A%84%E4%BA%8B) | 手機版畫面還沒做的部分（R10） |
 | [角色線計畫](%E8%A7%92%E8%89%B2%E7%B7%9A%E8%A8%88%E7%95%AB) | 白百合巡禮與琥珀的角色線（R9） |
 | [世界編輯器計畫](%E4%B8%96%E7%95%8C%E7%B7%A8%E8%BC%AF%E5%99%A8%E8%A8%88%E7%95%AB) | 局部匯入、介面整理、任務流程圖、特殊任務生成器（R11） |
+| [高等地下城計畫](%E9%AB%98%E7%AD%89%E5%9C%B0%E4%B8%8B%E5%9F%8E%E8%A8%88%E7%95%AB) | 歷史裂縫、歷史迴廊、禁果庭園、歡愉秘宮（R12） |
+| [特殊任務時段計畫](%E7%89%B9%E6%AE%8A%E4%BB%BB%E5%8B%99%E6%99%82%E6%AE%B5%E8%A8%88%E7%95%AB) | 內建特殊任務與事件的時段盤點與套用（R13） |
 | [開發回顧：問題盤點](%E9%96%8B%E7%99%BC%E5%9B%9E%E9%A1%A7%EF%BC%9A%E5%95%8F%E9%A1%8C%E7%9B%A4%E9%BB%9E) | 開發以來遇到的問題、原因與防範 |
 | [已完成](%E5%B7%B2%E5%AE%8C%E6%88%90) | 做完的計畫：做了什麼、規則寫在哪份文件 |
 

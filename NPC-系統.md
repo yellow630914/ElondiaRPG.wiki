@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/NPC_SYSTEM.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.3/docs/NPC_SYSTEM.md) 自動產生（v0.4.3）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/NPC_SYSTEM.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.4/docs/NPC_SYSTEM.md) 自動產生（v0.4.4）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 狀態：已實作（實作的位置見第 11、12 節）。金額單位為白鸛幣。
 
