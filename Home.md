@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.11/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.12/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.4.11。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.4.12。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -89,6 +89,7 @@
 | [旅途與城鎮事件（製作指南）](%E6%97%85%E9%80%94%E8%88%87%E5%9F%8E%E9%8E%AE%E4%BA%8B%E4%BB%B6%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) | 內容指南：旅途事件、城鎮事件 |
 | [地標（製作指南）](%E5%9C%B0%E6%A8%99%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) | 內容指南：地標 landmarks |
 | [特殊地圖（製作指南）](%E7%89%B9%E6%AE%8A%E5%9C%B0%E5%9C%96%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) | 內容指南：特殊地圖 specialMaps |
+| [地下城（製作指南）](%E5%9C%B0%E4%B8%8B%E5%9F%8E%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) | 內容指南：自建的地下城 dungeons |
 | [設計固定 NPC](%E8%A8%AD%E8%A8%88%E5%9B%BA%E5%AE%9A-NPC) | 設計方法：固定 NPC 的設計方法 |
 | [設計特殊任務](%E8%A8%AD%E8%A8%88%E7%89%B9%E6%AE%8A%E4%BB%BB%E5%8B%99) | 設計方法：特殊任務的設計方法與節奏 |
 | [世界書與提示詞](%E4%B8%96%E7%95%8C%E6%9B%B8%E8%88%87%E6%8F%90%E7%A4%BA%E8%A9%9E) | 設計方法：世界書的寫法與提示詞組 |
@@ -131,6 +132,7 @@
 | [世界編輯器計畫](%E4%B8%96%E7%95%8C%E7%B7%A8%E8%BC%AF%E5%99%A8%E8%A8%88%E7%95%AB) | 局部匯入、介面整理、任務流程圖、特殊任務生成器（R11） |
 | [高等地下城計畫](%E9%AB%98%E7%AD%89%E5%9C%B0%E4%B8%8B%E5%9F%8E%E8%A8%88%E7%95%AB) | 歷史裂縫、歷史迴廊、禁果庭園、歡愉秘宮（R12） |
 | [特殊任務時段計畫](%E7%89%B9%E6%AE%8A%E4%BB%BB%E5%8B%99%E6%99%82%E6%AE%B5%E8%A8%88%E7%95%AB) | 內建特殊任務與事件的時段盤點與套用（R13） |
+| [東大陸計畫](%E6%9D%B1%E5%A4%A7%E9%99%B8%E8%A8%88%E7%95%AB) | 東大陸南部與化龍族（R15） |
 | [開發回顧：問題盤點](%E9%96%8B%E7%99%BC%E5%9B%9E%E9%A1%A7%EF%BC%9A%E5%95%8F%E9%A1%8C%E7%9B%A4%E9%BB%9E) | 開發以來遇到的問題、原因與防範 |
 | [已完成](%E5%B7%B2%E5%AE%8C%E6%88%90) | 做完的計畫：做了什麼、規則寫在哪份文件 |
 

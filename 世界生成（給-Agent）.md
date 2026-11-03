@@ -1,6 +1,6 @@
-> 這一頁由 repo 的 [`worldgen/README.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.11/worldgen/README.md) 自動產生（v0.4.11）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`worldgen/README.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.12/worldgen/README.md) 自動產生（v0.4.12）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
-> 這個資料夾教 Agent（或玩家）用填空與指南生成一整個世界的人事物：怪物、物品、技能、狀態、特質、地標、特殊地圖、商店、固定 NPC、特殊任務、事件，以及配套的世界書與提示詞。
+> 這個資料夾教 Agent（或玩家）用填空與指南生成一整個世界的人事物：怪物、物品、技能、狀態、特質、地標、特殊地圖、地下城、商店、固定 NPC、特殊任務、事件，以及配套的世界書與提示詞。
 > 遊戲系統的規則在 [`docs/`](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96)；這裡的指南只講「怎麼寫出內容」，規則需要時指過去。計畫見 [世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB)。
 
 ## 0. 守則（一定要遵守）
@@ -8,8 +8,8 @@
 1. **只產出檔案**：所有產出放在 `worldgen/worlds/<世界的英文代號>/`。**不要改 `data/`、`src/`、`docs/`**，也不要改別的世界的資料夾。
 2. **一律做成新的世界**：產出的是「世界包」（見 [guides/content-file.md](%E4%B8%96%E7%95%8C%E5%8C%85%E8%88%87%E5%85%A7%E5%AE%B9%E6%AA%94%E7%9A%84%E6%A0%BC%E5%BC%8F)），玩家在遊戲裡用「🌍 世界 → 📥 匯入成新的世界」載入。內建的原版世界與玩家其他的世界不會被動到；玩壞了刪掉那個世界就好。
 3. **每改一次就檢查一次**：`WORLD=worldgen/worlds/<代號>/world.json npx vitest run src/__tests__/worldCheck.spec.ts`，看同一個資料夾的 `check-report.md`。**錯誤要修到 0**；「整理時改了」的提醒也要處理（那代表寫錯了，匯入時被默默改掉）。流程見 [balance/README.md](%E5%B9%B3%E8%A1%A1%E6%80%A7%E8%87%AA%E6%AA%A2%E6%B5%81%E7%A8%8B)。
-4. **新內容一律 `"custom": true`**，id 照各指南的規則（`mod_<種類>_<英文小寫>`、地標 `lm_`、特殊地圖 `sm_`、商店 `shop_`）。改內建的項目時用原本的 id、不加 `custom`；能新增就不要改內建的。
-5. **地圖是固定的**：地點、路線、地區、城鎮區塊、職業與種族目前不能新增或修改（[世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB) 決定 1）。所有內容都要放在現有的地點上；地點 id 查 `data/world/geography.json`。
+4. **新內容一律 `"custom": true`**，id 照各指南的規則（`mod_<種類>_<英文小寫>`、地標 `lm_`、特殊地圖 `sm_`、商店 `shop_`、地下城 `loc_`）。改內建的項目時用原本的 id、不加 `custom`；能新增就不要改內建的。
+5. **地圖是固定的**：聚落、路線、地區、城鎮區塊、職業與種族目前不能新增或修改（[世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB) 決定 1）。所有內容都要放在現有的地點上；地點 id 查 `data/world/geography.json`。例外是**自建的地下城**：可以新增，路線只能接內建的聚落（[guides/content-file](%E4%B8%96%E7%95%8C%E5%8C%85%E8%88%87%E5%85%A7%E5%AE%B9%E6%AA%94%E7%9A%84%E6%A0%BC%E5%BC%8F) 3.1 節）。
 6. **世界書是設定的來源**：動筆前先讀 `data/worldbook/elondia.worldbook.json` 相關的條目（地區、種族、勢力、神祇），內容不能和它矛盾；新增的設定最後要寫回世界書（[design/worldbook-and-prompts.md](%E4%B8%96%E7%95%8C%E6%9B%B8%E8%88%87%E6%8F%90%E7%A4%BA%E8%A9%9E)）。
 
 ## 1. 閱讀順序
@@ -38,6 +38,7 @@
 | 特殊任務 | [特殊任務（製作指南）](%E7%89%B9%E6%AE%8A%E4%BB%BB%E5%8B%99%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
 | 地標 | [地標（製作指南）](%E5%9C%B0%E6%A8%99%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
 | 特殊地圖 | [特殊地圖（製作指南）](%E7%89%B9%E6%AE%8A%E5%9C%B0%E5%9C%96%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
+| 自建的地下城 | [地下城（製作指南）](%E5%9C%B0%E4%B8%8B%E5%9F%8E%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
 | 商店 | [商店（製作指南）](%E5%95%86%E5%BA%97%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
 | 旅途與城鎮事件 | [旅途與城鎮事件（製作指南）](%E6%97%85%E9%80%94%E8%88%87%E5%9F%8E%E9%8E%AE%E4%BA%8B%E4%BB%B6%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89) |
 
@@ -45,7 +46,7 @@
 
 **內建內容的產生腳本**：`scripts/elondia/`（任務、獨特裝備、地下城事件、寄生物、打工線……），哪些可以重跑見那裡的 README。
 
-**任務線走向**：內建艾隆迪亞的所有特殊任務、地下城事件與寄生物的發作整理成一頁 [design/ElondiaQuestFlows.html](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.11/worldgen/design/ElondiaQuestFlows.html)（分支、條件、檢定、效果、親密場景）；內建內容改過之後在 repo 根目錄跑 `python3 worldgen/tools/flowdoc/flowdoc.py` 重新產生。
+**任務線走向**：內建艾隆迪亞的所有特殊任務、地下城事件與寄生物的發作整理成一頁 [design/ElondiaQuestFlows.html](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.12/worldgen/design/ElondiaQuestFlows.html)（分支、條件、檢定、效果、親密場景）；內建內容改過之後在 repo 根目錄跑 `python3 worldgen/tools/flowdoc/flowdoc.py` 重新產生。
 
 **遊戲攻略**：給玩家查的[特殊任務、事件、物品、NPC 與地標](%E6%94%BB%E7%95%A5%E7%B8%BD%E8%A6%BD)，同步到 wiki 的「遊戲攻略」；改了 `data/` 之後跑 `python3 worldgen/tools/guide/guide.py` 重新產生（沒重跑時測試會失敗）。
 
