@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/NPC_SYSTEM.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.10/docs/NPC_SYSTEM.md) 自動產生（v0.4.10）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/NPC_SYSTEM.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.4.11/docs/NPC_SYSTEM.md) 自動產生（v0.4.11）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 狀態：已實作（實作的位置見第 11、12 節）。金額單位為白鸛幣。
 
@@ -39,6 +39,7 @@
 | `requires`、`stages` | 固定 NPC：只在劇情旗標符合時出現；依旗標改變所屬地點與出沒 |
 | `character` | 戰鬥資料（入隊過、或戰鬥時才產生） |
 | `lineage` | 血統、部族、氏族（見第 13 節） |
+| `mentor` | 固定 NPC：老師，會教的特質（`perks`，可以另外寫 `affinity`、`price_mult`）。在主角身邊時受訓面板多出這些特質，見 [特質](%E7%89%B9%E8%B3%AA) 第 4.2 節、[慾望指標](%E6%85%BE%E6%9C%9B%E6%8C%87%E6%A8%99) 第 6.1 節 |
 
 - **普通人不能被攻擊**，所以沒有戰鬥資料。
 - 店主、公會職員、旅店老闆是「職員」：普通人，有 `spot`，不算在名單人數裡，不會移動。
