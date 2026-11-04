@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.14-hotfix/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.4.15/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.4.14-hotfix。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.4.15。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
