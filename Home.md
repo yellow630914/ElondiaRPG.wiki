@@ -1,8 +1,8 @@
 以 UI 操作數值、行動與戰鬥的奇幻 RPG 網頁遊戲。規則與數值由遊戲引擎處理；每次行動、事件或戰鬥結束後，引擎輸出一份結構化報告，再交給 AI 寫成事件的詳細經過（AI 可以關閉，不設定也能玩）。整個世界——怪物、物品、NPC、任務、事件、世界書——都可以在遊戲裡修改，或做成「世界包」分享。
 
-![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.5.1-hotfix/assets/map/elondia-map.webp)
+![埃隆迪亞大陸地圖](https://github.com/yellow630914/ElondiaRPG/raw/v0.5.2/assets/map/elondia-map.webp)
 
-目前的 wiki 對應 v0.5.1-hotfix。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
+目前的 wiki 對應 v0.5.2。線上玩：<https://yellow630914.github.io/ElondiaRPG/>・下載：[Releases](https://github.com/yellow630914/ElondiaRPG/releases)
 
 ## 玩家指南
 
@@ -132,8 +132,6 @@
 | [世界編輯器計畫](%E4%B8%96%E7%95%8C%E7%B7%A8%E8%BC%AF%E5%99%A8%E8%A8%88%E7%95%AB) | 局部匯入、介面整理、任務流程圖、特殊任務生成器（R11） |
 | [東大陸計畫](%E6%9D%B1%E5%A4%A7%E9%99%B8%E8%A8%88%E7%95%AB) | 東大陸南部與化龍族（R15） |
 | [炎華之地的內容規劃](%E7%82%8E%E8%8F%AF%E4%B9%8B%E5%9C%B0%E7%9A%84%E5%85%A7%E5%AE%B9%E8%A6%8F%E5%8A%83) | 炎華之地的世界書、怪物、物品、NPC、地標、任務清單（R15） |
-| [材料資訊計畫](%E6%9D%90%E6%96%99%E8%B3%87%E8%A8%8A%E8%A8%88%E7%95%AB) | 行囊的材料分類、材料的等級與用途（R24） |
-| [小改進計畫（第二輪）](%E5%B0%8F%E6%94%B9%E9%80%B2%E8%A8%88%E7%95%AB%EF%BC%88%E7%AC%AC%E4%BA%8C%E8%BC%AA%EF%BC%89) | 委託板的篩選與排序、自由行動的提醒、判定的加值拆解（R25） |
 | [開發回顧：問題盤點](%E9%96%8B%E7%99%BC%E5%9B%9E%E9%A1%A7%EF%BC%9A%E5%95%8F%E9%A1%8C%E7%9B%A4%E9%BB%9E) | 開發以來遇到的問題、原因與防範 |
 | [已完成](%E5%B7%B2%E5%AE%8C%E6%88%90) | 做完的計畫：做了什麼、規則寫在哪份文件 |
 
