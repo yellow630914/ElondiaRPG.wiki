@@ -1,1 +1,1 @@
-[ElondiaRPG](https://github.com/yellow630914/ElondiaRPG)・v0.5.8・由 repo 的文件自動產生
+[ElondiaRPG](https://github.com/yellow630914/ElondiaRPG)・v0.5.9・由 repo 的文件自動產生
