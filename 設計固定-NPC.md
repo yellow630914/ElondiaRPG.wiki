@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`worldgen/design/npc-design.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.5.10/worldgen/design/npc-design.md) 自動產生（v0.5.10）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`worldgen/design/npc-design.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.5.11/worldgen/design/npc-design.md) 自動產生（v0.5.11）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 目標：玩家給出設定（或直接用世界書），Agent 能為整個世界生成一批有層次、有關係、找得到的固定 NPC。例如替晨曦王國生成國王、替萊茵帝國生成皇帝、替每個特色建築配一位特色人物。
 > 格式見 [guides/npcs](%E5%9B%BA%E5%AE%9A-NPC%EF%BC%88%E8%A3%BD%E4%BD%9C%E6%8C%87%E5%8D%97%EF%BC%89)；範例見內建世界的 `data/world/npcs.json`（原本照這份指南做的 85 位，修改後併入內建）。系統規則見 [NPC 系統](NPC-%E7%B3%BB%E7%B5%B1)。
