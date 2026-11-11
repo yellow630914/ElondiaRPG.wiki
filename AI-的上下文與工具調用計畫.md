@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`docs/plan/roadmap/AGENT_MODE_PLAN.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.0/docs/plan/roadmap/AGENT_MODE_PLAN.md) 自動產生（v0.6.0）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`docs/plan/roadmap/AGENT_MODE_PLAN.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.1/docs/plan/roadmap/AGENT_MODE_PLAN.md) 自動產生（v0.6.0）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 上層：[未來計畫](%E6%9C%AA%E4%BE%86%E8%A8%88%E7%95%AB) R29。狀態：**還沒開始**（2026-11-10 排入，先當測試性功能做）。
 > 系統文件：[提示詞結構](%E6%8F%90%E7%A4%BA%E8%A9%9E%E7%B5%90%E6%A7%8B)（敘事、判定的提示詞）、[主動行動](%E4%B8%BB%E5%8B%95%E8%A1%8C%E5%8B%95)（AI 判定）、[慾望指標](%E6%85%BE%E6%9C%9B%E6%8C%87%E6%A8%99) 第 29 節（性經歷記錄）、[旅途與旅途事件](%E6%97%85%E9%80%94%E8%88%87%E6%97%85%E9%80%94%E4%BA%8B%E4%BB%B6) 第 5 節（線索池）。
