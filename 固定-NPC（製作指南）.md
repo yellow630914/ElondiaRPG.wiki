@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`worldgen/guides/npcs.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.3/worldgen/guides/npcs.md) 自動產生（v0.6.3）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`worldgen/guides/npcs.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.4/worldgen/guides/npcs.md) 自動產生（v0.6.4）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 這份文件講固定 NPC 的格式：每個欄位的範圍、出現在哪裡的四種寫法、能引用什麼，以及匯入時會被默默改掉的地方。怎麼設計一批角色不在這裡。
 > 系統文件：[NPC 系統](NPC-%E7%B3%BB%E7%B5%B1)（名單、標籤、地區、互動）、[夥伴、休息與奴隸契約](%E5%A4%A5%E4%BC%B4%E3%80%81%E4%BC%91%E6%81%AF%E8%88%87%E5%A5%B4%E9%9A%B8%E5%A5%91%E7%B4%84)（雇傭、任務同行）、[自訂內容](%E8%87%AA%E8%A8%82%E5%85%A7%E5%AE%B9) 第 4 節（固定 NPC 的編輯）。程式：`src/engine/mods.ts` 的 `sanitizeNpc`（整理）、`src/engine/npcs.ts`（登場、依旗標改變出沒）、`src/engine/population.ts`（每天在哪裡、站哪一格）。
