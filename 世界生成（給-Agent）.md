@@ -1,4 +1,4 @@
-> 這一頁由 repo 的 [`worldgen/README.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.5/worldgen/README.md) 自動產生（v0.6.5）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
+> 這一頁由 repo 的 [`worldgen/README.md`](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.6/worldgen/README.md) 自動產生（v0.6.6）。要修改請改 repo 裡的檔案；直接在 wiki 上編輯，下次同步時會被覆蓋。
 
 > 這個資料夾教 Agent（或玩家）用填空與指南生成一整個世界的人事物：怪物、物品、技能、狀態、特質、地標、特殊地圖、地下城、商店、固定 NPC、特殊任務、事件，以及配套的世界書與提示詞。
 > 遊戲系統的規則在 [`docs/`](%E6%96%87%E4%BB%B6%E5%9C%B0%E5%9C%96)；這裡的指南只講「怎麼寫出內容」，規則需要時指過去。計畫見 [世界生成計畫](%E4%B8%96%E7%95%8C%E7%94%9F%E6%88%90%E8%A8%88%E7%95%AB)。
@@ -46,7 +46,7 @@
 
 **內建內容的產生腳本**：`scripts/elondia/`（任務、獨特裝備、地下城事件、寄生物、打工線……），哪些可以重跑見那裡的 README。
 
-**任務線走向**：內建艾隆迪亞的所有特殊任務、地下城事件與寄生物的發作整理成一頁 [design/ElondiaQuestFlows.html](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.5/worldgen/design/ElondiaQuestFlows.html)（分支、條件、檢定、效果、親密場景）；內建內容改過之後在 repo 根目錄跑 `python3 worldgen/tools/flowdoc/flowdoc.py` 重新產生。
+**任務線走向**：內建艾隆迪亞的所有特殊任務、地下城事件與寄生物的發作整理成一頁 [design/ElondiaQuestFlows.html](https://github.com/yellow630914/ElondiaRPG/blob/v0.6.6/worldgen/design/ElondiaQuestFlows.html)（分支、條件、檢定、效果、親密場景）；內建內容改過之後在 repo 根目錄跑 `python3 worldgen/tools/flowdoc/flowdoc.py` 重新產生。
 
 **遊戲攻略**：給玩家查的[特殊任務、事件、物品、NPC 與地標](%E6%94%BB%E7%95%A5%E7%B8%BD%E8%A6%BD)，同步到 wiki 的「遊戲攻略」；改了 `data/` 之後跑 `python3 worldgen/tools/guide/guide.py` 重新產生（沒重跑時測試會失敗）。
 
